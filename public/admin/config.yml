@@ -199,6 +199,57 @@ collections:
           - { label: "Title", name: "title", widget: "string" }
           - { label: "Content", name: "content", widget: "markdown" }
 
+  # Collection: Remember (Victims Memorial, Memorial Projects, Day of Remembrance)
+  # NOTE: Victims & Fatality Tracker are separated into own collections below per request.
+  - name: "remember"
+    label: "Remember"
+    files:
+      - file: "content/victims-content.md"
+        label: "Victims Main Page"
+        name: "victims-content"
+        preview_path: "victims"
+        fields:
+          - { label: "Title", name: "title", widget: "string" }
+          - { label: "Intro", name: "intro", widget: "markdown" }
+          - {
+              label: "Meta Description",
+              name: "metaDescription",
+              widget: "string",
+              hint: "SEO description for search results (150-160 characters)",
+            }
+          - {
+              label: "Social Share Image",
+              name: "metaImage",
+              widget: "image",
+              hint: "Image for social media previews (1200x630px recommended)",
+            }
+      - file: "content/projects.md"
+        label: "Projects"
+        name: "projects"
+        preview_path: "projects"
+        fields:
+          - { label: "Title", name: "title", widget: "string" }
+          - { label: "Content", name: "content", widget: "markdown" }
+      - file: "content/remember.md"
+        label: "Day of Remembrance Page"
+        name: "remember"
+        preview_path: "remember"
+        fields:
+          - { label: "Title", name: "title", widget: "string" }
+          - { label: "Content", name: "content", widget: "markdown" }
+          - {
+              label: "Meta Description",
+              name: "metaDescription",
+              widget: "string",
+              hint: "SEO description for search results (150-160 characters)",
+            }
+          - {
+              label: "Social Share Image",
+              name: "metaImage",
+              widget: "image",
+              hint: "Image for social media previews (1200x630px recommended)",
+            }
+
   # Collections: Victims Data
   - name: "victims"
     label: "Victims"
@@ -307,57 +358,7 @@ collections:
           hint: "Optional source URL or source description. Not displayed on the public tracker.",
         }
 
-  # Collection: Remember (Victims Memorial, Memorial Projects, Day of Remembrance)
-  - name: "remember"
-    label: "Remember"
-    files:
-      - file: "content/victims-content.md"
-        label: "Victims Main Page"
-        name: "victims-content"
-        preview_path: "victims"
-        fields:
-          - { label: "Title", name: "title", widget: "string" }
-          - { label: "Intro", name: "intro", widget: "markdown" }
-          - {
-              label: "Meta Description",
-              name: "metaDescription",
-              widget: "string",
-              hint: "SEO description for search results (150-160 characters)",
-            }
-          - {
-              label: "Social Share Image",
-              name: "metaImage",
-              widget: "image",
-              hint: "Image for social media previews (1200x630px recommended)",
-            }
-      - file: "content/projects.md"
-        label: "Projects"
-        name: "projects"
-        preview_path: "projects"
-        fields:
-          - { label: "Title", name: "title", widget: "string" }
-          - { label: "Content", name: "content", widget: "markdown" }
-      - file: "content/remember.md"
-        label: "Day of Remembrance Page"
-        name: "remember"
-        preview_path: "remember"
-        fields:
-          - { label: "Title", name: "title", widget: "string" }
-          - { label: "Content", name: "content", widget: "markdown" }
-          - {
-              label: "Meta Description",
-              name: "metaDescription",
-              widget: "string",
-              hint: "SEO description for search results (150-160 characters)",
-            }
-          - {
-              label: "Social Share Image",
-              name: "metaImage",
-              widget: "image",
-              hint: "Image for social media previews (1200x630px recommended)",
-            }
-
-  # Collection: Why Safe Streets Matter (why it matters, our approach, dangerous areas)
+  # Collection: Why Safe Streets Matter (why it matters, our approach, dangerous areas, hot topics (Not currently in NavBar options))
   - name: "why safe streets matter"
     label: "Why Safe Streets Matter"
     files:
@@ -379,6 +380,13 @@ collections:
         label: "Dangerous Areas Page"
         name: "dangerous-areas"
         preview_path: "dangerous-areas"
+        fields:
+          - { label: "Title", name: "title", widget: "string" }
+          - { label: "Content", name: "content", widget: "markdown" }
+      - file: "content/hot-topics.md"
+        label: "Hot Topics Page"
+        name: "hot-topics"
+        preview_path: "hot-topics"
         fields:
           - { label: "Title", name: "title", widget: "string" }
           - { label: "Content", name: "content", widget: "markdown" }
@@ -461,14 +469,6 @@ collections:
         label: "Peer Mentorship Page"
         name: "peer-mentorship"
         preview_path: "peer-mentorship"
-        fields:
-          - { label: "Title", name: "title", widget: "string" }
-          - { label: "Content", name: "content", widget: "markdown" }
-      # NOTE: Currently empty page/content. TODO: Delete or move to other category
-      - file: "content/hot-topics.md"
-        label: "Hot Topics Page"
-        name: "hot-topics"
-        preview_path: "hot-topics"
         fields:
           - { label: "Title", name: "title", widget: "string" }
           - { label: "Content", name: "content", widget: "markdown" }
